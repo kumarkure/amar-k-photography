@@ -1,0 +1,1 @@
+console.log("Amar K Photography Website Loaded Successfully");
